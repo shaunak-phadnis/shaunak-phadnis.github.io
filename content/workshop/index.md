@@ -24,9 +24,9 @@ This workshop aims to bring together researchers in linguistics, philosophy, and
 
 ## Invited Speakers {#speakers}
 
-- **Sam Berstler**, MIT
-- **Mandy Simons**, Carnegie Mellon University
-- **Willow Starr**, Cornell University
+- **[Sam Berstler](https://samberstler.com/)**, MIT
+- **[Mandy Simons](https://mandysimons.owlstown.net/)**, Carnegie Mellon University
+- **[Willow Starr](https://wstarr.org/)**, Cornell University
 
 
 For any information, contact [Shaunak Phadnis](mailto:sphadnis@umass.edu), or [Gabriel Levc](mailto:glevc@umass.edu)
@@ -88,7 +88,7 @@ Coming soon
 ## Organizing Committee {#contact}
 
 - Shaunak Phadnis (Department of Linguistics)
-- Gabriel Levc (Department of Philosophy)
+- [Gabriel Levc](https://www.gabriellevc.com/) (Department of Philosophy)
 
 Faculty advisors: María Biezma, Ana Arregui
 
