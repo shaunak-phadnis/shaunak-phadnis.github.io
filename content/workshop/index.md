@@ -51,7 +51,7 @@ Abstracts should be no more than two pages, using letter-size or A4 paper with 1
 
 \[Nov 2\] Abstract Submissions open
 
-\[Dec 21\] Submissions close
+~~\[Dec 21\]~~\[Jan 4\] Submissions close
 
 \[Feb 10\] Notifications of acceptance
 
