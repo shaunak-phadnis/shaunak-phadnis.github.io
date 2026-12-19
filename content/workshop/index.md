@@ -39,7 +39,7 @@ Abstracts must present original research in progress that has not been published
 
 Abstracts should be no more than two pages, using letter-size or A4 paper with 1-inch (2.54 cm) margins on all sides and 12-point Times New Roman font. A third page may be included exclusively for references, large figures, or tables. 
 
-Abstracts must be submitted as PDFs via [Oxford Abstracts](https://app.oxfordabstracts.com/stages/84331/submitter) by December 21, 2026. 
+Abstracts must be submitted as PDFs via [Oxford Abstracts](https://app.oxfordabstracts.com/stages/84331/submitter) by ~~December 21~~ January 4th, 2027. 
 
 <!---
 Abstracts must present original research in progress that has not been published or accepted for publication at the time of submission. Each individual may submit a maximum of one abstract as a sole author and one as a co-author, or two abstracts as a co-author.
